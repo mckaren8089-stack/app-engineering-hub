@@ -1,0 +1,27 @@
+{
+  "id": "/app-engineering-hub/keygen/",
+  "name": "کلیدساز کارن",
+  "short_name": "کلیدساز",
+  "lang": "fa",
+  "dir": "rtl",
+  "description": "ساخت کلید خصوصی و هش آن فقط در مرورگر",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17283b",
+  "theme_color": "#17283b",
+  "icons": [
+    {
+      "src": "./key-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./key-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

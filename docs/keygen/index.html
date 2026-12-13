@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#17283b">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';img-src 'self';manifest-src 'self';worker-src 'self';connect-src 'none';base-uri 'none';form-action 'none';object-src 'none'">
+<title>کلیدساز کارن</title>
+<link rel="manifest" href="./keygen.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./key.svg">
+<link rel="stylesheet" href="./keygen.css">
+<script src="./keygen.js" defer></script>
+</head>
+<body>
+<main>
+  <header><img src="./key.svg" alt="" width="56" height="56"><div><p class="eyebrow">ابزار مستقل کارن</p><h1>کلیدساز کارن</h1></div></header>
+  <p class="lead">برای هر سرویس یک کلید جدا بساز. ساخت کلید و هش روی همین دستگاه انجام می‌شود؛ این صفحه هیچ‌کدام را ذخیره یا ارسال نمی‌کند.</p>
+  <section aria-labelledby="use-existing" class="note"><h2 id="use-existing">کلید قبلی داری؟</h2><p>برای ورود با همان کلید قبلی، کلید تازه نساز. کلید تازه فقط پس از ثبت هش آن در سرویس مقصد پذیرفته می‌شود.</p></section>
+  <section aria-label="ساخت کلید">
+    <div class="actions"><button id="make" type="button">ساخت کلید تازه</button><button id="clear" class="sub" type="button" disabled>پاک‌کردن از صفحه</button></div>
+    <noscript><p>ساخت کلید به JavaScript نیاز دارد.</p></noscript>
+    <p role="status" id="status" aria-live="polite">هنوز کلیدی ساخته نشده.</p>
+    <div id="results" hidden>
+      <div class="output">
+        <label for="key">کلید خصوصی • برای ورود به پنل</label>
+        <input id="key" type="password" readonly dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <p>با نام «پنل آمار کارن – GitHub» در خزانهٔ خودت ذخیره کن. کلید خصوصی را در چت یا GitHub نفرست.</p>
+        <div class="actions"><button id="show" class="sub" type="button" aria-pressed="false">نمایش کلید</button><button id="copy-key" class="sub" type="button">کپی کلید خصوصی</button></div>
+      </div>
+      <div class="output">
+        <label for="hash">هش SHA-256 • برای تنظیم سرویس</label>
+        <input id="hash" type="text" readonly dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <p>هش، رمز ورود نیست. ساخت این کلید هیچ تغییری در Cloudflare یا پنل فعال نمی‌دهد.</p>
+        <button id="copy-hash" class="sub" type="button">کپی هش</button>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
